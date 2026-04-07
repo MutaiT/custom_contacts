@@ -1,15 +1,15 @@
 <odoo>
-    <!-- Inherit the existing contacts form view to add a custom field to it -->>
+    <!-- Inherit the existing contacts form view to add a custom field to it -->
     <record id="view_partner_form_inherit_customer_code" model="ir.ui.view">
         <!-- Name of the inherited view -->
         <field name="name">res.partner.form.inherit.customer.code</field>
-        <!-- Target Model -->>
+        <!-- Target Model -->
         <field name="model">res.partner</field>
-        <!-- Reference to the original contacts form view -->>
+        <!-- Reference to the original contacts form view -->
         <field name="inherit_id" ref="base.view_partner_form"/>
-        <!-- XML architecture modification -->>
+        <!-- XML architecture modification -->
         <field name="arch" type="xml">
-            <!-- Insert the customer code field after the vat(Tax ID) field -->>
+            <!-- Insert the customer code field after the vat(Tax ID) field -->
             <xpath expr="//field[@name='vat']" position="after">
                 <field name="customer_code"/>
             </xpath>
